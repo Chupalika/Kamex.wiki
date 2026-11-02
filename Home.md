@@ -1,4 +1,6 @@
-## Welcome to the Kamex wiki!
+## Summary
+Welcome to the Kamex Wiki!
+
 Kamex is a web app built for organizing and running osu! tournaments. It provides tournament hosts and players with a central convenient platform for various tournament related activities.
 
 ## Features
@@ -17,7 +19,7 @@ Here are some of the cool features currently on Kamex!
 * Themeable elements: primary/accent colors, font, (mappool slot) category colors and icons
 
 ## Upcoming Features
-Here are some of upcoming features that I am planning to add eventually (subject to change)!
+Here are some upcoming features that are planned to be added eventually (subject to change)!
 * Scoresheet feature: Create scoresheets for your teams to track scores. There will be settings to customize things like layout, permissions, and highest/avg scores. This is actually already partially implemented in the form of tournament stats.
 * Referee tool: A feature that will simplify match refereeing, with buttons to invite players/teams, change maps, start/abort, etc. and keep track of picks/bans and score. Will also auto submit match results and progression to Kamex!
 * Match progression: Records things like warmups, bans, rolls, picks, and possibly tourney-specific custom things like, say, trap cards.
