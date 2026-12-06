@@ -1,5 +1,4 @@
-### Overview
-This page will describe the general workflow of hosting a tournament on Kamex. Most of the information here will be geared towards hosts, but other staff members should find some useful info here as well.
+Most of the information here will be geared towards hosts, but other staff members should find some useful info here as well.
 
 ### Starting out
 Once you have gotten a tournament created, you can check out the **Settings** page to see what you can edit. There, you will see up to nine different editors:
@@ -63,3 +62,8 @@ This one is a long but important one. Let's go through it section at a time.
   * Color - The color of the mappool slot card's header.
   * Icon Link - A URL for an image that will show up at the top right of the mappool slot card. Recommended to use the file upload.
 * Podium - Click the + button to add a podium participant. They will show up on the front page once the tournament is in the **Concluded** stage! You can have up to 10 podium participants.
+
+### Player Editor
+<img height="355" src="https://github.com/user-attachments/assets/e0c7fe62-e669-4f4e-be9d-89fe440aa18f" />
+
+This will probably rarely be used. The few cases are, manually adding or removing players, manually setting a player's seed, or refreshing player data. On the last point, normally, players' username, country, and rank are captured upon registration and saved, but if a player changes their username or country on osu!, then this is useful for updating it on Kamex. **Refresh all player data** would normally be used after registrations end to ensure that all participants are within the rank range.
